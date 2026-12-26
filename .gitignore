@@ -1,0 +1,5 @@
+# Binário compilado (vai para a release, não para o repositório)
+calculadora
+calculadora-linux-x86_64
+calculadora-windows-x64.exe
+*.o
